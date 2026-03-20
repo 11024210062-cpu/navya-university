@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navya University</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:white;
+    scroll-behavior:smooth;
+    background:black;
+}
+
+/* NAVBAR */
+.navbar{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(15px);
+    z-index:1000;
+}
+
+.navbar h2{
+    font-weight:700;
+    color:#00eaff;
+}
+
+.navbar a{
+    color:white;
+    margin-left:25px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    color:#00eaff;
+}
+
+/* SECTION */
+.section{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* OVERLAY */
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.9));
+}
+
+/* CONTENT */
+.content{
+    position:relative;
+    z-index:2;
+    animation:fadeUp 1s ease;
+}
+
+.content h1{
+    font-size:3.5rem;
+    margin-bottom:15px;
+}
+
+.content p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+
+/* BUTTON */
+button{
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    background:linear-gradient(45deg,#00eaff,#0072ff);
+    color:white;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(0,234,255,0.6);
+}
+
+button:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 35px rgba(0,234,255,1);
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    width:230px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    transition:0.4s;
+    box-shadow:0 0 25px rgba(0,0,0,0.6);
+}
+
+.card:hover{
+    transform:translateY(-15px) scale(1.05);
+    background:rgba(255,255,255,0.2);
+    box-shadow:0 0 40px rgba(0,234,255,0.8);
+}
+
+/* FOOTER */
+.footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>Navya University</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<section class="section" style="background-image:url('https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?q=80&w=1600&auto=format&fit=crop');">
+    <div class="overlay"></div>
+    <div class="content">
+        <h1>Welcome to Navya University</h1>
+        <p>Future Starts Here 🚀</p>
+        <button onclick="scrollToSection('courses')">Explore Courses</button>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" style="background-image:url('https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1600&auto=format&fit=crop');">
+    <div class="overlay"></div>
+    <div class="content">
+        <h1>About Us</h1>
+        <p>Innovation | Excellence | Global Opportunities</p>
+    </div>
+</section>
+
+<!-- COURSES -->
+<section id="courses" class="section" style="background-image:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop');">
+    <div class="overlay"></div>
+    <div class="content">
+        <h1>Our Courses</h1>
+
+        <div class="cards">
+            <div class="card">💻 Computer Science</div>
+            <div class="card">📊 Business</div>
+            <div class="card">⚙️ Engineering</div>
+            <div class="card">🤖 AI & Data Science</div>
+        </div>
+    </div>
+</section>
+
+<!-- ADMISSION -->
+<section class="section" style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1600&auto=format&fit=crop');">
+    <div class="overlay"></div>
+    <div class="content">
+        <h1>Admissions Open 2026</h1>
+        <p>Join India's most futuristic campus 🔥</p>
+        <button>Apply Now</button>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section" style="background-image:url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1600&auto=format&fit=crop');">
+    <div class="overlay"></div>
+    <div class="content">
+        <h1>Contact Us</h1>
+        <p>Email: info@navyauniversity.edu</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>© 2026 Navya University | Designed by Tanish Tyagi</p>
+</div>
+
+<!-- SCROLL SCRIPT -->
+<script>
+function scrollToSection(id){
+    document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+<!-- 🤖 YOUR IBM WATSON ASSISTANT (REAL WORKING) -->
+<script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "8b5f4f8a-6607-45ce-94f1-f67ff7133b06",
+    region: "au-syd",
+    serviceInstanceID: "9a9993e4-e114-4317-9cc2-99e41959d572",
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + 
+          (window.watsonAssistantChatOptions.clientVersion || 'latest') + 
+          "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
+
+</body>
+</html>
